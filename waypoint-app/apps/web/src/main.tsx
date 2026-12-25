@@ -1,7 +1,7 @@
 import { createRoot } from "react-dom/client";
 import "./style.css";
 import typescriptLogo from "/typescript.svg";
-import { Header, Counter } from "@repo/ui";
+import { Sample } from "@waypoint/ui";
 
 const App = () => (
   <div>
@@ -15,10 +15,9 @@ const App = () => (
         alt="TypeScript logo"
       />
     </a>
-    <Header title="Web" />
     <div className="card">
-      <Counter />
     </div>
+    <Sample />
   </div>
 );
 

@@ -7,7 +7,7 @@ This is a community-maintained example. If you experience a problem, please subm
 Run the following command:
 
 ```sh
-npx create-turbo@latest -e with-vite-react
+npx create-turbo@latest -e waypoint
 ```
 
 ## What's inside?
@@ -17,9 +17,9 @@ This Turborepo includes the following packages and apps:
 ### Apps and Packages
 
 - `web`: a React and [Vite](https://vite.dev) TypeScript app
-- `@repo/ui`: a stub component library shared by the `web` app
-- `@repo/eslint-config`: shared ESLint configuration
-- `@repo/typescript-config`: shared `tsconfig.json` files
+- `@waypoint/ui`: a stub component library shared by the `web` app
+- `@waypoint/eslint-config`: shared ESLint configuration
+- `@waypoint/typescript-config`: shared `tsconfig.json` files
 
 Each package and app is 100% [TypeScript](https://www.typescriptlang.org/).
 

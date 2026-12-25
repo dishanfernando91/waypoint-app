@@ -1,11 +1,14 @@
 {
-  "name": "with-vite-react",
+  "name": "waypoint",
   "private": true,
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "typecheck": "turbo run typecheck"
+
   },
   "devDependencies": {
     "eslint": "10.9.1",

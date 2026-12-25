@@ -1,1 +1,1 @@
-module.exports = require("@repo/eslint-config");
+module.exports = require("@waypoint/eslint-config");
